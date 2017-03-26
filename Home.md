@@ -9,7 +9,7 @@ If you use this app for a published article, please cite it as:
 
 Dotan, D., & Dehaene, S. (2013). How do we convert a number into a finger trajectory? _Cognition_, 129, 512-529.
 
-### Bugs
+### Bugs and contact
 
 **TrajTracker is still under development, this repository contains a development version that is still being modified frequently.** We expect a first release around June 2017.
 
