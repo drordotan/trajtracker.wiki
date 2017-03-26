@@ -7,7 +7,7 @@ It is based on the [Expyriment](http://expyriment.org) framework, written in pyt
 
 If you use this app for a published article, please cite it as:
 
-Dotan, D., & Dehaene, S. (2013). How do we convert a number into a finger trajectory? Cognition, 129, 512-529.
+Dotan, D., & Dehaene, S. (2013). How do we convert a number into a finger trajectory? _Cognition_, 129, 512-529.
 
 ### Bugs
 
